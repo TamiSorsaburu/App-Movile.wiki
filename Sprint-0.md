@@ -7,8 +7,11 @@ Realizar reuniones regulares para las dailys donde se expondrá el avance del pr
 ***
 ### 30/08/23
 ### En día de la fecha con todos los integrantes presentes se realizó la primera reunión del sprint 0  en el cual se debatieron los siguientes temas:
+* La idea del proyecto: 
+En un principio todos acordamos en realizar una aplicación que sea un sistema de gestión para un taller automotor, luego de que la idea fue expuesta a la profesora Viviana nos dimos cuenta de que el uso de la app a crear era más de uso administrativo por lo que se decidió cambiar el enfoque.
+Nuevamente, se debatió sobre el objetivo principal y su funcionalidad.
+Entre todos acordamos producir una app para un taller automotor, pero que brinde sus diferentes servicios a los clientes, siguiendo en parte la idea de la página web del cuatrimestre pasado "Service del Automotor".
 * Todo el equipo estuvo de acuerdo en elegir como Scrum Master a la compañera Tamara Sorsaburu.
-* Debatimos el objetivo principal de la aplicación móvil a desarrollar, cuál sería la idea principal, su funcionalidad y analizando los posibles servicios que brindara.
 * Se efectuó parte de la actualización de la documentación IEEE 830.
 * Se planteó las posibles historias de usuarios dejando las TK a debatir en el próximo encuentro.
 
@@ -16,8 +19,8 @@ Realizar reuniones regulares para las dailys donde se expondrá el avance del pr
 ### 02/08/23
 En día de la fecha nos reunimos mediante Discord para detallar:
 * el maquetado de la interfaz gráfica atreves de Figma.
-* Se debatió sobre cambiar algunas  funcionalidades de la app.
-* Se agregaron las US al project con sus respectivas TK.
+* Se debatió sobre cambiar algunas funcionalidades de la app.
+* Se retomó nuevamente las HISTORIAS DE USUARIO agregando sus respectivas TK.
 
 
 
