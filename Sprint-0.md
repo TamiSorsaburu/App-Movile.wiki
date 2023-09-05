@@ -10,7 +10,7 @@ Realizar reuniones regulares para las dailys donde se expondrá el avance del pr
 * La idea del proyecto: 
 En un principio todos acordamos en realizar una aplicación que sea un sistema de gestión para un taller automotor, luego de que la idea fue expuesta a la profesora Viviana nos dimos cuenta de que el uso de la app a crear era más de uso administrativo por lo que se decidió cambiar el enfoque.
 Nuevamente, se debatió sobre el objetivo principal y su funcionalidad.
-Entre todos acordamos producir una app para un taller automotor, pero que brinde sus diferentes servicios a los clientes, siguiendo en parte la idea de la página web del cuatrimestre pasado "Service del Automotor".
+Entre todos acordamos producir una app para un taller automotor, pero que brinde sus diferentes servicios a través de la aplicación a los clientes, siguiendo en parte la idea de la página web del cuatrimestre pasado "Service del Automotor".
 * Todo el equipo estuvo de acuerdo en elegir como Scrum Master a la compañera Tamara Sorsaburu.
 * Se efectuó parte de la actualización de la documentación IEEE 830.
 * Se planteó las posibles historias de usuarios dejando las TK a debatir en el próximo encuentro.
