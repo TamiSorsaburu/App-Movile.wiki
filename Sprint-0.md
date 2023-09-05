@@ -18,9 +18,10 @@ Entre todos acordamos producir una app para un taller automotor, pero que brinde
 ***
 ### 02/08/23
 En día de la fecha nos reunimos mediante Discord para detallar:
-* el maquetado de la interfaz gráfica atreves de Figma.
+* el maquetado de la interfaz gráfica atreves de Figma, debatiendo colores, imágenes y las funcionalidades visibles del inicio como botones.
 * Se debatió sobre cambiar algunas funcionalidades de la app.
 * Se retomó nuevamente las HISTORIAS DE USUARIO agregando sus respectivas TK.
+* Sé continuo con la documentación ieee 830.
 
 
 
