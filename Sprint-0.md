@@ -6,7 +6,7 @@ Realizar reuniones regulares para las dailys donde se expondrá el avance del pr
 
 ***
 ### 30/08/23
-### En día de la fecha con todos los integrantes presentes se realizó la primera reunión del sprint 0  en el cual se debatieron los siguientes temas:
+### En día de la fecha con la mitad de los integrantes presentes, ya que no todos coincidían con la fecha y hora del meet se efectuó la primera reunión del sprint 0  en el cual se debatieron los siguientes temas:
 * La idea del proyecto: 
 En un principio todos acordamos en realizar una aplicación que sea un sistema de gestión para un taller automotor, luego de que la idea fue expuesta a la profesora Viviana nos dimos cuenta de que el uso de la app a crear era más de uso administrativo por lo que se decidió cambiar el enfoque.
 Nuevamente, se debatió sobre el objetivo principal y su funcionalidad.
