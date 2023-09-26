@@ -1,0 +1,1 @@
+Planificar 3 casos de prueba para la app a desarrollar en el proyecto.
