@@ -8,7 +8,8 @@
 
 
 ***
-## 22/09/23
+
+## 27/09/23
 * Nuevamente, aparecen conflictos en las ramas locales, se vuelve a solucionar enviando los archivos a gitIgnore.
 
 
