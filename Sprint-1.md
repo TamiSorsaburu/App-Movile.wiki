@@ -17,7 +17,7 @@
 * Todos los integrantes decidimos otra vez clonar  el repositorio ya que los errores de git no nos permiten actualizar ni enviar cambios atrasándonos en el proyecto.
 
 ***
-*27/09/23
+##27/09/23
 *Luego de que la profesora Viviana comunico que la fecha de entrega se extendía, se decidió entre todos crear un repositorio nuevo para empezar de cero el proyecto y poder avanzar. Ya que las soluciones anteriormente mencionadas no resultaron.
 
 [Link del repositorio nuevo](https://github.com/Margarita-Bravo/Service-del-Automotor)
