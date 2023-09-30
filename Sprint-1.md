@@ -23,7 +23,7 @@
 
 ***
 ## 29/09/23
-Se modificó la documentación IEEE plasmando las capturas de las Activitys  y en un link de GDB se agregó los códigos de las activitys realizadas. 
+Se modificó la documentación IEEE plasmando las capturas de las Activitys  y en un link de GDB se agregó los códigos de las activitys realizadas por cada estudiante. 
 
 
 
