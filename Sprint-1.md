@@ -19,7 +19,7 @@
 
 ***
 ## 28/09/23
-* 
+* Se cambió la rama base que se llamaba "main"(el cambio se hizo en el apartado de configuración general), ya que por error un integrante del proyecto pusheo una rama que tenia muchos problemas trayendo archivos que deberían ser ignorados en el gitIgnore, y se agregó la rama "master" como rama predeterminada.
 
 ***
 ## 29/09/23
