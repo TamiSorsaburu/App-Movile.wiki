@@ -12,5 +12,7 @@ Automatizar con Selenium IDE el siguiente material publicado Material 3 de estud
 
 https://drive.google.com/file/d/1vKOh9J16tt70Iuh9p85yCPk9yhrS1rz7/view?usp=sharing
 
-#### Accesibilidad en el proyecto (Sprint2)
+####  Accesibilidad en el proyecto (Sprint 2)
+* Se deja evidencia del video en el cual se muestra la accesibilidad agregada al proyecto
+
 https://drive.google.com/file/d/1oK5lXGfjFTTiRo19skVDeCBVfLsV-HUl/view
