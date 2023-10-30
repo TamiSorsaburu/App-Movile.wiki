@@ -12,3 +12,4 @@ A través del grupo de WHATSAPP se decidió crear la base de datos del proyecto 
 Todos los compañeros presentes nos reunimos mediante meet para dividir tareas, como realizar el registro, los crud de las entidades y demás funciones de la app. 
 ***
 ## 23/10/23
+Nos reunimos para dividir las tareas que faltan, ocurrieron muchos errores con la base de datos, pero fueron resueltos. Por falta de tiempo se decide trabajar en solo lo primordial para presentar la app con funcionalidad. 
