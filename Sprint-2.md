@@ -15,4 +15,4 @@ Todos los compañeros presentes nos reunimos mediante meet para dividir tareas, 
 Nos reunimos para dividir las tareas que faltan, ocurrieron muchos errores con la base de datos, pero fueron resueltos. Por falta de tiempo se decide trabajar en solo lo primordial para presentar la app con funcionalidad. 
 ***
 ## ACLARACIÓN Para ingresar a la app
-Para poder utilizar la app como administrador se debe registrar con el correo admin@gmail.com 
+Como aclararon en clases hoy martes 31/10 dejamos las credenciales de acceso a la app. Para poder ingresar la app como administrador se debe registrar con el correo admin@gmail.com, como usuario cualquier correo.
