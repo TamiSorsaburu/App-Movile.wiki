@@ -13,3 +13,6 @@ Todos los compañeros presentes nos reunimos mediante meet para dividir tareas, 
 ***
 ## 23/10/23
 Nos reunimos para dividir las tareas que faltan, ocurrieron muchos errores con la base de datos, pero fueron resueltos. Por falta de tiempo se decide trabajar en solo lo primordial para presentar la app con funcionalidad. 
+***
+## ACLARACIÓN Para ingresar a la app
+Para poder utilizar la app como administrador se debe registrar con el correo admin@gmail.com 
